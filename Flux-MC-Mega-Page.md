@@ -10,7 +10,7 @@ These are the rules for the MC and Discord server.
 - No killing players
 - No inappropriate signs, chat, or builds. (CANNOT BE BYPASSED)
 - No plot trapping or excessive plots (CANNOT BE BYPASSED)
-- No destroying or plotting of server landmarks (like large chunks of terrain, or server spawn) without permission. (CANNOT BE BYPASSED)
+- No destroying or claiming of server landmarks (like large chunks of terrain, or server spawn) without permission. (CANNOT BE BYPASSED)
 - No inappropriate, loud, or high range music discs (CANNOT BE BYPASSED)
 - No hacking, cheating, or using illegal modifications like Xray (CANNOT BE BYPASSED)
 - No bypassing or breaking the claim system or other systems set by us (CANNOT BE BYPASSED)
