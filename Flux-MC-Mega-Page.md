@@ -91,10 +91,10 @@ Plot areas go up to 10 blocks down, and infinitely up.
 
 Although you start out with a small plot claiming area, the more time that you spend on the server, the more plot blocks you get to use. You can use /flan expand (number) to expand your plot that number of blocks in the direction you are facing.
 
-## Shops
+## Shops (NOT DONE)
 SHOPS BY DEFAULT DO NOT HAVE PROTECTION AGAINST YOUR STOCK!! PROTECT IT
 
-### Crafting
+### Crafting (NOT DONE)
 W = Wood
 B = Wool
 I = Iron
@@ -106,7 +106,7 @@ X X X
 
 This will craft a shop block.
 
-### Setting up
+### Setting up (NOT DONE)
 SHOPS BY DEFAULT DO NOT HAVE PROTECTION AGAINST YOUR STOCK!! PROTECT IT
 
 # Small stuff
