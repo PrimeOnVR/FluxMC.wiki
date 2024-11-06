@@ -18,10 +18,14 @@ These are the rules for the MC and Discord server.
 Certain rules, like burning items, can be bypassed in your own plots, but signs need to be clearly visible for any rules being modified inside your plot. These signs cannot be hidden in any way, or they are deemed invalid.
 
 During server events like a Purge, these rules may be bypassed.
+
 # Server IP and quick links
 Direct MC Java server : fluxsmp.mcserv.fun
+
 Live updating world map : https://fluxsmp.mcserv.fun:26989
+
 MC Bedrock : (PORT: 26988) (SERVER ADDRESS: fluxsmp.mcserv.fun)
+
 Discord server : https://discord.gg/KgbTr4xwa2
 
 # Supported Mods
@@ -51,8 +55,11 @@ If you want to play our server on a platform other than java, we support bedrock
 To join our server (assuming you've already got your bedrock account whitelisted) you will need to add our server info to your server list. Please enter this info below exactly, as it is not the same as the Java server info.
 
 SERVER ADDRESS:
+
 fluxsmp.mcserv.fun
+
 PORT:
+
 26988
 
 ### Linking to your Java account
@@ -70,6 +77,7 @@ Please note that loud or NSFW music or having your range on your music disc be t
 
 ## Plots
 On this server, you can set up plots to protect your items and change certain rules inside your plots. Here are some things you can do.
+
 ### Setting up a plot
 You can craft a Gold Hoe and right click at two corners of your base to set up a plot. From there, you can configure it, and change it how you need it to be.
 
