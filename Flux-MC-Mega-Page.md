@@ -115,7 +115,9 @@ I = Iron
 X = Nothing
 
 W B W
+
 W I W
+
 X X X
 
 This will craft a shop block.
