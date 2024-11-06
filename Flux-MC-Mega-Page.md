@@ -7,9 +7,13 @@ Just to note: both our Java and Bedrock layers require whitelisting. Please DM a
 
 ## Java Tutorial
 
+Make sure to watch this video so you can install the things needed for the best possible experience, and in case you need the .mrpack file, check the announcements of our discord to get it!
+
 https://github.com/user-attachments/assets/3412dff0-7ad4-4af7-98a7-f1e010f2c2a2
 
 ## Bedrock Tutorial
+
+Bedrock support may vary, but if you cannot access java edition in any way, its a good option to get you started!
 
 https://github.com/user-attachments/assets/b4b89bf6-90fa-4d48-9d92-829da6b269b9
 
