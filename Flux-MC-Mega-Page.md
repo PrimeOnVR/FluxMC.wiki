@@ -3,6 +3,16 @@ This is information about the various server features of Flux SMP. Use this to l
 
 Just to note: both our Java and Bedrock layers require whitelisting. Please DM any Server Manager on our Discord server to be added. Remember, the Java and Bedrock whitelists are different, so please specify what platform and username you have so we can properly add you.
 
+# How to join
+
+## Java Tutorial
+
+https://github.com/user-attachments/assets/3412dff0-7ad4-4af7-98a7-f1e010f2c2a2
+
+## Bedrock Tutorial
+
+https://github.com/user-attachments/assets/b4b89bf6-90fa-4d48-9d92-829da6b269b9
+
 # Rules
 These are the rules for the MC and Discord server.
 
