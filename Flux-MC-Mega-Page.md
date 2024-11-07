@@ -133,3 +133,5 @@ Here are some small tweaks we made to gameplay:
 - Double doors and trapdoors will both open as one
 - Leads are better and easier to use
 - During first few days of server opening, nether is locked
+- Crafted rails give more rails per rail
+- Minecarts are 2X speed
