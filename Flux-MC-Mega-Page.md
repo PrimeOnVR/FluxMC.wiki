@@ -3,6 +3,19 @@ This is information about the various server features of Flux SMP. Use this to l
 
 Just to note: both our Java and Bedrock layers require whitelisting. Please DM any Server Manager on our Discord server to be added. Remember, the Java and Bedrock whitelists are different, so please specify what platform and username you have so we can properly add you.
 
+# Major Planned Events
+
+Here are some events that will happen over time on the server!
+
+-  campfire meetup (teaching how to use plots, seeing what members are up to)
+- pvp enabling (enabling pvp on the server)
+- nether unlocking (unlocking nether)
+- pvp arena (making a fighting arena for duels with temp gear)
+- trading center (making a hub for players to make shops with guis)
+- purge (disabling plot protection and some server rules)
+- christmas event (meetup to make a christmas build)
+- end unlocking (unlocking end)
+
 # How to join
 
 ## Java Tutorial
@@ -135,3 +148,4 @@ Here are some small tweaks we made to gameplay:
 - During first few days of server opening, nether is locked
 - Crafted rails give more rails per rail
 - Minecarts are 2X speed
+- Horses and other mounts don't move when saddled
